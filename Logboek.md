@@ -23,6 +23,9 @@ Deze dag was er een GSAP challenge van Sanne. Omdat dit sterk leek op css-javasc
 Deze dag heb ik na afloop van de workshop responsive images alles toegepast op mijn project en heb ik de performance getest op zowel desktop als mobiel. Na het geven van een vaste width en height en de picture tag, source en srcset tags voor avif/webp formaat, kreeg mijn website een score van 100%, wat voor mij een happy momentje was.
 
 ## dag 9 - 25-04-2024
+Deze dag heb ik verder gewerkt aan mijn client-side scripting, wat nog niet naar behoren toe werkte.
 
 ## dag 10 - 26-04-2024
+Met behulp van Justus heb ik mijn interactie werkend gekregen met client-side scripting, wat voor mij weer een happy momentje was.
+
 ## dag 11 - 06-05-2024

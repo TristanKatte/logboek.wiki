@@ -3,3 +3,26 @@ De maandag na afloop van de midterms voelde net als een kater hebben, Het voelde
 
 ## Dag 2 - 16-04 2024
 Ook deze dag verliep stroef, desondanks dat ik die dag een practicum had bezocht over het gestructureerd opzetten van de nodejs omgeving. Ook hier liep ik te veel af te wachten.
+
+## Dag 3 - 17-04-2024
+Op deze dag was er een workshop over layout shifts en hoe je UI states kon ontwerpen ervoor. Ik had die dag een success state als error state ontworpen, maar nog niet toegepast in mijn project.
+
+## Dag 4 - 18-04-2024
+Ik heb met behulp van Suus het voor elkaar gekregen om gekozen sdgs te posten naar de volgende pagina met afbeeldingen. Dit was voor mij een happy momentje, gezien ik hier lang moeite mee had om het werkend te krijgen.
+
+## dag 5 - 19-04-2024
+Deze vrijdag was er een code/design review. Hierbij heb ik mijn project meer ge refactored, omdat er veel ongebruikte code in stond die zowel tussen comments stonden en code die zou werken, maar ik nergens in mijn project had toegepast. Na het weghalen van onnodige code, was het een opluchting dat mijn code iets meer leesbaar was geworden. Daarnaast heb ik positieve feedback gekregen van medestudenten op mijn schetsen van UI states, waardoor ik meer zelfvertrouwen in mijn eigen werk heb gekregen.
+
+## dag 6 - 22-04-2024
+Deze dag was er een workshop over perceived performance en lazy loading over hoe je je project sneller kon maken met behulp van deze twee begrippen. Ik had het nog niet in zijn geheel toegepast in mijn project.
+
+## dag 7 - 23-04-2024
+Deze dag was er een GSAP challenge van Sanne. Omdat dit sterk leek op css-javascript, begreep ik gauw de basis van iets nieuws, wat voor mij een happy momentje was.
+
+## dag 8 - 24-04-2024
+Deze dag heb ik na afloop van de workshop responsive images alles toegepast op mijn project en heb ik de performance getest op zowel desktop als mobiel. Na het geven van een vaste width en height en de picture tag, source en srcset tags voor avif/webp formaat, kreeg mijn website een score van 100%, wat voor mij een happy momentje was.
+
+## dag 9 - 25-04-2024
+
+## dag 10 - 26-04-2024
+## dag 11 - 06-05-2024

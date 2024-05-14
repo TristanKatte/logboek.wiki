@@ -29,3 +29,18 @@ Deze dag heb ik verder gewerkt aan mijn client-side scripting, wat nog niet naar
 Met behulp van Justus heb ik mijn interactie werkend gekregen met client-side scripting, wat voor mij weer een happy momentje was.
 
 ## dag 11 - 06-05-2024
+Vandaag was er een workshop over client-side scripting UX, wat betekent dat je een loading state, transition of iets anders kan toepassen in je project. Ik heb hier niet veel mee kunnen doen, gezien mijn functional layer nog niet af is en daarbij niet kan enhancen.
+
+## dag 12 - 07-05-2024
+Op deze dag was er een tweede GSAP challenge waar ik deel aan heb genomen. Het was weer leuk om iets nieuws te leren en het snel kunnen toepassen in de challenge.
+
+## dag 13 - 08-05-2024
+Vandaag heb ik de retrospect gehad van sprint 10. Hierbij heb ik bij de indicatoren, waar nodig was, peerfeedback gevraagd en gekregen.
+
+## dag 14 - 13-05-2024
+Vandaag heb ik met medestudenten uit squad F die ook Hand/Footprint als opdrachtgever hebben een projectboard gemaakt en taken verdeeld over wat er deze sprint opgeleverd moet worden.
+
+## dag 15 - 14-05-2024
+Vandaag heb ik verder gewerkt aan mijn project voor Hand/Footprint.
+
+In de vakanties en vrije dagen heb ik ook Javascript geleerd met de deeltaak JS fundamentals. Omdat ik hier iedere keer wat nieuws leer, krijg ik meerdere happy momenten, omdat ik deze kennis kan toepassen voor mijn project, en dan met name client-side scripting.
